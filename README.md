@@ -305,3 +305,33 @@ This was an exploratory analysis using the datasets available. Relationships bet
 #### Project File
 
 [Download The Price of Gold – Power BI File](https://github.com/JKD321/powerbi-portfolio/releases/tag/gold-price-v1.0)
+
+
+---
+
+### US Housing Market – What Drives House Prices?
+
+This project was an opportunity to investigate the factors influencing residential property prices using a large US housing dataset. It helped me develop my understanding of data analysis, DAX and presenting business insights through Power BI..
+
+An interactive Power BI dashboard exploring:
+
+- Property quality and condition
+- Property age
+- Living area and property size
+- Bedroom count
+- Differences between neighbourhoods
+
+**Key findings**
+
+- Property quality shows a strong relationship with average sale price.
+- Larger properties generally achieve higher sale prices.
+- Newer properties tend to command higher average prices.
+- Neighbourhood has a significant influence on property values.
+- Bedroom count alone is not a reliable predictor of sale price.
+
+**Tools:** Microsoft Power BI
+
+**Focus:** Data analysis, DAX measures, data visualisation and business insight.
+
+[View project and download Power BI file](https://github.com/JKD321/powerbi-portfolio/releases/tag/us-house-prices-v1.0)
+
