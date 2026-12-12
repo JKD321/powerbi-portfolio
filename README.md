@@ -333,5 +333,11 @@ An interactive Power BI dashboard exploring:
 
 **Focus:** Data analysis, DAX measures, data visualisation and business insight.
 
+### Dashboard Screenshots
+
+![US Housing Market Overview](assets/PD1.png)
+
+![US Housing Market Price Drivers](assets/PD2.png)
+
 [View project and download Power BI file](https://github.com/JKD321/powerbi-portfolio/releases/tag/us-house-prices-v1.0)
 
